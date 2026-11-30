@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "0.2.4",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v0.2.4/Astrolabe-0.2.4.zip",
-  "sha256": "2b55ff51a7d00170f81e8b254e61f25146669bc327c75426d6c9953f016432f7",
-  "size": 82612507,
-  "notes": "One clip key, any key, length dropdown",
-  "published": "2026-11-30T07:03:41Z",
-  "signature": "4c478a59f43b96ad1452dc2392e3c4319a28aa536bf2bc05f371206eeb67f7f3823da58ee897558969c3dd534f5b994f915e4aa7aaa9a0da4bc838d4ca998902"
+  "version": "0.2.5",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v0.2.5/Astrolabe-0.2.5.zip",
+  "sha256": "316fbb206e33a059197fe1c4759cb1ed4b3f5e48856a34fa11e83bbe30d5068e",
+  "size": 82620975,
+  "notes": "Starry clip sound",
+  "published": "2026-11-30T07:12:39Z",
+  "signature": "b2fa2a89a6fcd9ce44c890cad515c61f0fd90f48a096bb597762590d3a06801a9375f5464fdbca425c9aa7acfefb152b8886fd995a3945b4d861382c6232b702"
 }
