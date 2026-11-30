@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "0.2.1",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v0.2.1/Astrolabe-0.2.1.zip",
-  "sha256": "1299499a4fad5d27e2feae360a3804dc29899fe4992ce59f292c6cc3626bf31e",
-  "size": 82524071,
-  "notes": "Scrolling no longer changes settings, MP4 by default",
-  "published": "2026-11-30T04:41:41Z",
-  "signature": "8def7aeb4228fec2b1145fb8a3006497f221a36b4105329e823f46a1f96ded92d1366a904bb5ced9b8367dc0c9325a384497bc05b956a78ecd5801f480bc580d"
+  "version": "0.2.3",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v0.2.3/Astrolabe-0.2.3.zip",
+  "sha256": "bdc456c59ba7fcbd84a7290c6a94e93a307e3cbcfb01213cc7018a6dcadb5de3",
+  "size": 82608051,
+  "notes": "Clip keys in games that aren't recorded",
+  "published": "2026-11-30T06:45:18Z",
+  "signature": "f2ae62eaf2606be359c8188094aec1cde824eea3c2852645b2c4281cc88737c06988b2ee3a002d68eb26e9886acabcf3152117a9ee3ed6cd4c1d54eee5e70008"
 }
