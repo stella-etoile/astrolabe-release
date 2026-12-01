@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "0.2.9",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v0.2.9/Astrolabe-0.2.9.zip",
-  "sha256": "c37eddaaf9a17c7e212526a73aa6868dad2fb788809fc86d9369af81f41fb89f",
-  "size": 82664945,
-  "notes": "Full screen shows just the video",
-  "published": "2026-12-01T21:28:34Z",
-  "signature": "380caea883c07ed463550e9ca07c1b5282fb7d3e54c758c8b3153b68b555ad20cf0f27df889c82e6ce4fba7d4a1b6109f1d08526899b24e6e10473d1ae31800d"
+  "version": "0.2.10",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v0.2.10/Astrolabe-0.2.10.zip",
+  "sha256": "d928aefdee610e53f0b52050f29cdd3dc1fb99e10dddfa554f4d46271b9dd7d1",
+  "size": 82667822,
+  "notes": "Fix: window couldn't be resized after full screen",
+  "published": "2026-12-01T22:39:03Z",
+  "signature": "b7fc7ed5a2f55dc4a2aea909e55b6423fef9c18ca28f81eb747c42f9d8c1542a9072851f1dd271d1340d91de6947c918586f7ebdbcfc5a61dff3b1aeed637b09"
 }
