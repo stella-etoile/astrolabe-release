@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "0.2.13",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v0.2.13/Astrolabe-0.2.13.zip",
-  "sha256": "635d8324be07397427476aec70dda58b5ae3c91f8509dca8a0520e6ce828f551",
-  "size": 82681508,
-  "notes": "Clip zoom, looping preview, thinner full screen timeline",
-  "published": "2026-12-03T16:41:17Z",
-  "signature": "c4dff21837571a851aab078b201cd776ff2aae50c8dbc4edae525e0f8c122635bb1c0c577bf0cc2aec82055597329e21bfc97ce1703488141356fbf8286eb703"
+  "version": "0.2.22",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v0.2.22/Astrolabe-0.2.22.zip",
+  "sha256": "e19dbb59081c475498117b287aa4ff682462c7f63b08b06e059c9844e3b524e3",
+  "size": 82704622,
+  "notes": "Watches only while the League client is open; instant tab switching; past games added when the client opens",
+  "published": "2026-12-03T19:12:54Z",
+  "signature": "eb1128ff9d2dbdf73092acc5b064ed28da271b7bf81d589e11bccbe6f146f6255178fc271ea849451e118fcd580923bb8a4d0990a54127be4ac21acb2ffd4903"
 }
