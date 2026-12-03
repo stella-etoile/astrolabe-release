@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "0.2.10",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v0.2.10/Astrolabe-0.2.10.zip",
-  "sha256": "d928aefdee610e53f0b52050f29cdd3dc1fb99e10dddfa554f4d46271b9dd7d1",
-  "size": 82667822,
-  "notes": "Fix: window couldn't be resized after full screen",
-  "published": "2026-12-01T22:39:03Z",
-  "signature": "b7fc7ed5a2f55dc4a2aea909e55b6423fef9c18ca28f81eb747c42f9d8c1542a9072851f1dd271d1340d91de6947c918586f7ebdbcfc5a61dff3b1aeed637b09"
+  "version": "0.2.12",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v0.2.12/Astrolabe-0.2.12.zip",
+  "sha256": "7a996407c844fa39d1f16cee8838e257244c91e673ab3a8817baf97f6696a945",
+  "size": 82673221,
+  "notes": "Fix: champions showing in Korean without an icon",
+  "published": "2026-12-03T00:01:39Z",
+  "signature": "0a97c23bd4eb5a7e7c6b31a415107b108ec0eff88b8a7ba7faa03c81064668a434a06666f535ff96bd3090cb7e1088f964a908d17a86074ed4b4b0ce480ae308"
 }
