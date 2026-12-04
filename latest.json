@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "0.2.34",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v0.2.34/Astrolabe-0.2.34.zip",
-  "sha256": "2a3874b5f13b147d8805004f5f79b4a7853d8aabf9d7c7ab91c6af81fdbb7c3d",
-  "size": 82804648,
-  "notes": "ARAM and Arena: no Vision, GD@15 or XPD@15 in the Analysis tables",
-  "published": "2026-12-04T04:14:16Z",
-  "signature": "f3625f7c653c7cf9f7946accaa62cc29c6e59436ff1d54de57ed4e896a01b83038c88f79823d27a72ea8c7ae74da125e5d6a608f4cdac2b54d7e27625a00b104"
+  "version": "1.0.2",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.0.2/Astrolabe-1.0.2.zip",
+  "sha256": "f9c1cc83e516756e06ed45e1ceb54bf9d7cb60b34f34a7c541b9231917413397",
+  "size": 82828651,
+  "notes": "1.0.2 — Feedback tab: clearer wording for bug reports and the reply field",
+  "published": "2026-12-04T07:52:22Z",
+  "signature": "3db866d33c4393cea5d8c5c506c9e0c956d6484d16b6c1dc85ac1f5c15f943fee83a9ae1435377ec55ffc8cc43f4e45b8fe8fcc2eb2e41bf85eebaf363c27e01"
 }
