@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "0.2.22",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v0.2.22/Astrolabe-0.2.22.zip",
-  "sha256": "e19dbb59081c475498117b287aa4ff682462c7f63b08b06e059c9844e3b524e3",
-  "size": 82704622,
-  "notes": "Watches only while the League client is open; instant tab switching; past games added when the client opens",
-  "published": "2026-12-03T19:12:54Z",
-  "signature": "eb1128ff9d2dbdf73092acc5b064ed28da271b7bf81d589e11bccbe6f146f6255178fc271ea849451e118fcd580923bb8a4d0990a54127be4ac21acb2ffd4903"
+  "version": "0.2.23",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v0.2.23/Astrolabe-0.2.23.zip",
+  "sha256": "4e1c28092e358d553260310f9719098a6dd1c6fd46c043c6cc30ec656cc3079f",
+  "size": 82723766,
+  "notes": "Analysis: kill and death maps are back; KDA in the sessions and champions tables reads K/D/A then the ratio, lined up",
+  "published": "2026-12-04T00:07:29Z",
+  "signature": "07eb80bccf91d18e5aa51e2bfd35804989e7ec8a13ccf2b1a678631363f28ebc688e1c31c422e4eff7c81135971633631018f16ee12507adaafe56cb9e55870b"
 }
