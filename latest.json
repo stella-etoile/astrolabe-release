@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "0.2.29",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v0.2.29/Astrolabe-0.2.29.zip",
-  "sha256": "7fc48a285ddbfa46f7bda864a8fb86a94118bb8d9848919ec7ca636aba93b23e",
-  "size": 82767300,
-  "notes": "Game view: the kill map no longer grows huge on some games; right-click a drawing to open its folder or delete it",
-  "published": "2026-12-04T01:31:41Z",
-  "signature": "d834adc980cf24f380acc1fd4f429bac1503fe3c5f2cd3167bed38685dc9382639f399f5f2cd380654560a8de8e84432bb80426ed7857b4a492fa01d41aed703"
+  "version": "0.2.31",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v0.2.31/Astrolabe-0.2.31.zip",
+  "sha256": "05ef955f5f98177c7948180d485fa2c7efe247dae4c83c769a91711b767d8bab",
+  "size": 82768089,
+  "notes": "Analysis: tighter K/D/A — two-digit numbers touch the slashes, one-digit ones keep a space",
+  "published": "2026-12-04T02:00:08Z",
+  "signature": "1d363c820bf4378df2ea3d42c2feeb5d94f22dd0df2a22903656283e8f05c86469e70bf2ca15b4d8288c1d10a4cb3774001cefc79ea2d6beb2877625c8d5ab0b"
 }
