@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.0.3",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.0.3/Astrolabe-1.0.3.zip",
-  "sha256": "7d83181f3fb6efc1b2faa5c861b6ba7aa2da445256ac72f81e6bd3c1ade6947e",
-  "size": 82825386,
-  "notes": "1.0.3 - tidier Feedback page",
-  "published": "2026-12-04T08:04:22Z",
-  "signature": "11d62340762607435f810bae4705ed5b271c469f23f452e8e42d270d23a635df0ef6893a833946637ac4b8ed1a000131f8b917a7bbc0f3dd77960bf07263450a"
+  "version": "1.0.4",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.0.4/Astrolabe-1.0.4.zip",
+  "sha256": "bf51030d331dce855ada2c312cc2d640d5bd1ac0a52f75e4dc64395c0c795f2f",
+  "size": 82828909,
+  "notes": "1.0.4 — moving on the timeline deselects the selected kill, so the chronological map stays accurate",
+  "published": "2026-12-04T22:55:23Z",
+  "signature": "d4c96facdbc80f335f54007f4bf5c1d95f0805946a23e56f1573e447d1ad1eeee8c48d2c7ed24e3b20d9528731f73e4009a42a87a3085ada8c0acfbbfce92c08"
 }
