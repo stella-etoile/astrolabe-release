@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "0.2.27",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v0.2.27/Astrolabe-0.2.27.zip",
-  "sha256": "d2578e3a594dce63beb0883857dc05f75e45aa1bffa79587cdc384ae2457b46e",
-  "size": 82758999,
-  "notes": "Analysis: win rate by role, win rates no longer cut off; ARAM kill maps show dots with a champion and time card on hover",
-  "published": "2026-12-04T00:58:49Z",
-  "signature": "aeb204eb73800d717e5366838e84c5ab4ed73ca55a1f0830a158a5832057b699efcf50f35d1eb0517c72774cec71b9b731a0e81821a45762dc60dcafe35edb09"
+  "version": "0.2.29",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v0.2.29/Astrolabe-0.2.29.zip",
+  "sha256": "7fc48a285ddbfa46f7bda864a8fb86a94118bb8d9848919ec7ca636aba93b23e",
+  "size": 82767300,
+  "notes": "Game view: the kill map no longer grows huge on some games; right-click a drawing to open its folder or delete it",
+  "published": "2026-12-04T01:31:41Z",
+  "signature": "d834adc980cf24f380acc1fd4f429bac1503fe3c5f2cd3167bed38685dc9382639f399f5f2cd380654560a8de8e84432bb80426ed7857b4a492fa01d41aed703"
 }
