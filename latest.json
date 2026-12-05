@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.0.19",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.0.19/Astrolabe-1.0.19.zip",
-  "sha256": "0102fcf2366b22f205931942ff94c41c24426023deb6176138025c247ee5c44b",
-  "size": 82922846,
+  "version": "1.0.0",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.0.0/Astrolabe-1.0.0.zip",
+  "sha256": "535c03c02772d3e91532a18333f26aef6b5e992e3abbb6eaee6eec30023d406b",
+  "size": 82922939,
   "notes": "Astrolabe 1.0.0",
-  "published": "2026-12-05T19:53:27Z",
-  "signature": "82ae4fb50c04d860c96605bb9983ba30821057ac290b017ec815143c82f77366e01dbd48ad961bf0e205a06ed34d7792edf9a596b40a00a5b73192034a28f807"
+  "published": "2026-12-05T20:20:45Z",
+  "signature": "d48d65a5886f6eb1138f5972c3c83af5ba7c8f12d13741e67f47cfe49091d088cb182d0e632bdd10600d4e4608246c9c04e799965375eeb27014efc171595d07"
 }
