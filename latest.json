@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.0.7",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.0.7/Astrolabe-1.0.7.zip",
-  "sha256": "458c31214377841c901742d81da51628968deb93bf419660b9cebd09fec1cb36",
-  "size": 82841254,
-  "notes": "1.0.7 — middle-button drag scrolling; the wheel over Analysis filters scrolls the page",
-  "published": "2026-12-05T04:34:34Z",
-  "signature": "4002cfd31099c2af303df967aeb44e31668c450c6f6a6d2eb6074c419de3e2c9fde2bb6c4494cb26c38f283c64c94f51720add7486e8f3962713053fc69ddd0c"
+  "version": "1.0.8",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.0.8/Astrolabe-1.0.8.zip",
+  "sha256": "97a5e2bcec01b87c707a401736b173571d20264b1572b48f8d420e81f7de37d0",
+  "size": 82842288,
+  "notes": "1.0.8 — Analysis: filter Summoner's Rift games by role",
+  "published": "2026-12-05T06:29:39Z",
+  "signature": "2963315430224a22afc8408e4f9899e88f694a70cda0c95ed2d117ad74513333862caf75823329eb247a093a54ac10d723a15e6f36612ff9495df8a83d81680a"
 }
