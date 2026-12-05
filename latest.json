@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.0.4",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.0.4/Astrolabe-1.0.4.zip",
-  "sha256": "bf51030d331dce855ada2c312cc2d640d5bd1ac0a52f75e4dc64395c0c795f2f",
-  "size": 82828909,
-  "notes": "1.0.4 — moving on the timeline deselects the selected kill, so the chronological map stays accurate",
-  "published": "2026-12-04T22:55:23Z",
-  "signature": "d4c96facdbc80f335f54007f4bf5c1d95f0805946a23e56f1573e447d1ad1eeee8c48d2c7ed24e3b20d9528731f73e4009a42a87a3085ada8c0acfbbfce92c08"
+  "version": "1.0.5",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.0.5/Astrolabe-1.0.5.zip",
+  "sha256": "c9192f532a6a5e77b14f0c1620c2f2a85397330ad9f90c4477e8a468482d5fad",
+  "size": 82832617,
+  "notes": "1.0.5 — exact CS everywhere (League's in-game data rounds it to tens); older games are corrected in the background",
+  "published": "2026-12-05T03:02:57Z",
+  "signature": "b7cf218d447b3f82c1ff9e38da2c923860378e7ee3a71462755f650c952d330313c8fc9aae33017f6551bcfd86d6c20470919fee315a50a4e4d9fc73be204a06"
 }
