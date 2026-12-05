@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.0.5",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.0.5/Astrolabe-1.0.5.zip",
-  "sha256": "c9192f532a6a5e77b14f0c1620c2f2a85397330ad9f90c4477e8a468482d5fad",
-  "size": 82832617,
-  "notes": "1.0.5 — exact CS everywhere (League's in-game data rounds it to tens); older games are corrected in the background",
-  "published": "2026-12-05T03:02:57Z",
-  "signature": "b7cf218d447b3f82c1ff9e38da2c923860378e7ee3a71462755f650c952d330313c8fc9aae33017f6551bcfd86d6c20470919fee315a50a4e4d9fc73be204a06"
+  "version": "1.0.7",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.0.7/Astrolabe-1.0.7.zip",
+  "sha256": "458c31214377841c901742d81da51628968deb93bf419660b9cebd09fec1cb36",
+  "size": 82841254,
+  "notes": "1.0.7 — middle-button drag scrolling; the wheel over Analysis filters scrolls the page",
+  "published": "2026-12-05T04:34:34Z",
+  "signature": "4002cfd31099c2af303df967aeb44e31668c450c6f6a6d2eb6074c419de3e2c9fde2bb6c4494cb26c38f283c64c94f51720add7486e8f3962713053fc69ddd0c"
 }
