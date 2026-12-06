@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.0.2",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.0.2/Astrolabe-1.0.2.zip",
-  "sha256": "7f451ed46e40080144cde00535eaa3bba7aae48afa292c47e3d409ea5565f6fe",
-  "size": 82931584,
-  "notes": "Click the video to play or pause it.",
-  "published": "2026-12-06T02:44:08Z",
-  "signature": "3ea4e61f9c1845027b4b8ca9b65dfbf258ecf1c96ce860dc6bf3caf3b2a2e573818afb7d4e2b59f69f00d5ef834c823278b764f7fe4be183fa1b5ad6d0408c0b"
+  "version": "1.0.3",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.0.3/Astrolabe-1.0.3.zip",
+  "sha256": "c656e417d4f128e96eb045933395892355b56bcd1b53ef53cef18a366f331acd",
+  "size": 82975240,
+  "notes": "- Every clip is now saved in one clips folder inside your recordings folder, named after its game. Clips you already have move there, and the Files tab still shows which game each one is from.\n- Export clip is now Save clip as .mp4, with the resolution right beside it.\n- Share clip is now Share .astr.\n- New in Settings > Saving clips: open the clips folder after Save clip as .mp4, with the new clip selected.\n- What's new: this window, shown once after each update. Open it again from Settings > Updates.\n- The Queue tab (auto-accept, auto-ban and auto-pick) has been removed.",
+  "published": "2026-12-06T20:50:41Z",
+  "signature": "4ba11b77119f5d6fae301929554a03c30c028dbbafb1872eb9bf038dfc7f0dba6bbe730e12d6625bc41278fcb58ceb155ac8dfafa0c7d8a5ed87be082abe2409"
 }
