@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.0.3",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.0.3/Astrolabe-1.0.3.zip",
-  "sha256": "c656e417d4f128e96eb045933395892355b56bcd1b53ef53cef18a366f331acd",
-  "size": 82975240,
-  "notes": "- Every clip is now saved in one clips folder inside your recordings folder, named after its game. Clips you already have move there, and the Files tab still shows which game each one is from.\n- Export clip is now Save clip as .mp4, with the resolution right beside it.\n- Share clip is now Share .astr.\n- New in Settings > Saving clips: open the clips folder after Save clip as .mp4, with the new clip selected.\n- What's new: this window, shown once after each update. Open it again from Settings > Updates.\n- The Queue tab (auto-accept, auto-ban and auto-pick) has been removed.",
-  "published": "2026-12-06T20:50:41Z",
-  "signature": "4ba11b77119f5d6fae301929554a03c30c028dbbafb1872eb9bf038dfc7f0dba6bbe730e12d6625bc41278fcb58ceb155ac8dfafa0c7d8a5ed87be082abe2409"
+  "version": "1.0.4",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.0.4/Astrolabe-1.0.4.zip",
+  "sha256": "a4036f5bbca9aca61aeac195d08b239a8a0c94820d9df14dd08f70a56bb2eb00",
+  "size": 83062798,
+  "notes": "- Other games (experimental): record games besides League. Turn it on in Settings > Other games, then Detect running games and add the game you're playing.\n- Test shows a game's live feed: what Astrolabe records of its window right now.\n- Recordings of other games are in the new Other games tab, with their file sizes: just the video and sound, with no events or stats. Open one to take notes with times, draw on the frame and save clips, like a League game.\n- Choose each game's own audio sources: in Settings > Other games, turn off Use the same audio sources for every game, then click a game.\n- With other games on, Astrolabe watches even while the League client is closed, and says Waiting for games.",
+  "published": "2026-12-06T22:17:17Z",
+  "signature": "d28af449812e663adfab3c2e2f19f19c0c1df7689a15af92702ac2961d0327c66141230780895e3c5b54838972afef145a79e334e719a711521c0bcd7360120c"
 }
