@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.0.4",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.0.4/Astrolabe-1.0.4.zip",
-  "sha256": "a4036f5bbca9aca61aeac195d08b239a8a0c94820d9df14dd08f70a56bb2eb00",
-  "size": 83062798,
-  "notes": "- Other games (experimental): record games besides League. Turn it on in Settings > Other games, then Detect running games and add the game you're playing.\n- Test shows a game's live feed: what Astrolabe records of its window right now.\n- Recordings of other games are in the new Other games tab, with their file sizes: just the video and sound, with no events or stats. Open one to take notes with times, draw on the frame and save clips, like a League game.\n- Choose each game's own audio sources: in Settings > Other games, turn off Use the same audio sources for every game, then click a game.\n- With other games on, Astrolabe watches even while the League client is closed, and says Waiting for games.",
-  "published": "2026-12-06T22:17:17Z",
-  "signature": "d28af449812e663adfab3c2e2f19f19c0c1df7689a15af92702ac2961d0327c66141230780895e3c5b54838972afef145a79e334e719a711521c0bcd7360120c"
+  "version": "1.0.9",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.0.9/Astrolabe-1.0.9.zip",
+  "sha256": "5cd7d98b3343a89ded0854571005350119f43ab123d224a894a6b70f67cce6c4",
+  "size": 83120945,
+  "notes": "- Fixed: the sound in recordings could be up to half a second behind the picture, a different amount each game. Astrolabe now knows exactly when the video stopped recording.\n- Sync test: measures against the moment the beep is played, the way a game plays its sound, and no longer counts your speakers' delay against your mic.",
+  "published": "2026-12-08T20:38:40Z",
+  "signature": "715b6b722888c41fa54bbe9cfcf29af6b35538f3262ebda48ef9e0fab7c47fe8375151e55e9f6e2df4fe58d48454b8ae632ccb16b5b911b3bc79ae80f5b6e70c"
 }
