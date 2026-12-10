@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.0.5M",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.0.5M/Astrolabe-1.0.5M.zip",
-  "sha256": "d73baa7f9df4230785388580a8158ca33f6e34ca4090a79e682ab790e40da2ad",
-  "size": 83143011,
-  "notes": "- Fixed: the sound in recordings could be up to half a second behind the picture, a different amount each game. Astrolabe now knows exactly when the video stopped recording.\n- Your older recordings get the same fix in the background after this update (a few seconds each; it waits while a game is being recorded).\n- Fixed: each audio track could land up to about 0.15 seconds off the picture, a different amount each recording. Tracks now line up the same way every time.\n- Sync test (Settings > Audio tracks): a window flashes and beeps while Astrolabe records it, then it measures how far each track's sound is from the picture on your PC. Apply fixes it for your next recordings.\n- Each audio track has a sync offset beside its Test button, if you'd rather set it yourself.\n- If the video recorder crashes as it stops (ffmpeg 9.1 sometimes does), at most the last second is lost and the sound still lines up.\n- Fixed: clips shared as .astr in Original quality started the picture about a second after the sound, so sites like X played the sound late.",
-  "published": "2026-12-10T00:52:47Z",
-  "signature": "4140d74698366961f38121cf0bcbb60930f3c055bb23dafff58262c9332a451f03aa081fc4ad22d0e35252c39470227364c0c80273039d7d99d906d5e02b7707"
+  "version": "1.0.6",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.0.6/Astrolabe-1.0.6.zip",
+  "sha256": "e57a7a790ba249715d5f32c568a563ca7c8f7e257d74055231908e8b3f3a6009",
+  "size": 83223049,
+  "notes": "- Deadlock: tick Record Deadlock in Settings > Other games and it's recorded whenever it runs, with markers for your kills, deaths, objectives and the Mid-Boss, and whether each match was a win or a loss. They come from Steam's timeline, so Steam's Game Recording needs to be on. Deadlock games you recorded before get their markers too.\n- Other games has a tab per game (and All). Each Deadlock match becomes its own recording, trimmed to the match: from a few seconds before it starts to a few seconds after the Patron falls. The lobby, Hideout and loading time between matches are dropped. Deadlock sessions you recorded before are split the same way.\n- A Deadlock match shows the Kills and Deaths lanes even when you had none.",
+  "published": "2026-12-10T03:07:15Z",
+  "signature": "fb7fc5b1a14655b18d9ff3b2e55ad93a31a8f4d6b8d640a16f9f56ee948a927a2c57839c7421d69f885d1cdc120f971b6841c162656107465aab83a2fb982f09"
 }
