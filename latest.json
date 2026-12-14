@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.0.8",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.0.8/Astrolabe-1.0.8.zip",
-  "sha256": "dfb5d155c4058a52e85f7c8fc1412bae7a4da25b9b47e81ed99f2171acefcb68",
-  "size": 83624279,
-  "notes": "- How to set it up (Settings → Other games, next to Record Deadlock, and in the Deadlock tab) shows what to turn on for Deadlock, with screenshots: Steam's Record in Background, Steam's own video kept small, -condebug in Deadlock's launch options, and Astrolabe's boxes. Each step shows whether Astrolabe can see it's on, checked again when you come back from Steam. It opens by itself when you tick Record Deadlock.",
-  "published": "2026-12-13T23:32:43Z",
-  "signature": "d337e675e79b7bcceedc49d5da64b5631330b2790cc59471d0a42bd0cd91caee7092b66afe56ab0b3bd53ea09b5a8df1d69bf952f5dfaf48b5fea8cc3b804708"
+  "version": "1.0.9",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.0.9/Astrolabe-1.0.9.zip",
+  "sha256": "e0776e7a9d65d9e297daea8c6467cb08223f62e501f050d06d50b15ddba7fd0b",
+  "size": 83628475,
+  "notes": "- Use the same settings for all games is now at the top of the Video card in League's, Deadlock's and every game's tab of Settings.\n- Deadlock's Record these modes boxes can be ticked and unticked without Show Deadlock in Matches. Turning a mode off has Astrolabe look each match's mode up on deadlock-api.com (and ticks Get each match's hero, assists and mode if it was off).",
+  "published": "2026-12-14T01:02:22Z",
+  "signature": "bd1d42d9409f22d115fb4b73d3279382b7d533f92cc93439d46b04363a6e2f42d7056fa0d27c4e87986c8c8a13e151ce26bdd801e924c9ed73f1e2917f96dc00"
 }
