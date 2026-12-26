@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.2.1",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.2.1/Astrolabe-1.2.1.zip",
-  "sha256": "9a3ea34d7e6f673b30f6d0c8d9271118973b323f86365acdcec949f4ef831492",
-  "size": 85534225,
-  "notes": "- Archive: the folder list and the folder you picked each take half of the middle column, and the preview fills the right one, its picture resizing with the window. Apply rules now is under the folder list.\n\n---\n\n- The window can be made shorter on every tab, Archive too. A game's page still needs its room, so opening one makes a short window taller, and leaving it puts the height back.",
-  "published": "2026-12-26T16:33:49Z",
-  "signature": "7f39e3840815a57a643f63178326ef10b47105937648175a9cd0d68f29653b7736f68004e852881177930df0ad2977a9cdbbc55976482b0c1c9c67d6ee6ec301"
+  "version": "1.2.2",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.2.2/Astrolabe-1.2.2.zip",
+  "sha256": "6be626dcd6c68ee87130f7e984a6e26beebb622ece0191bf20349bb5e500823a",
+  "size": 85557714,
+  "notes": "- Astrolabe opens much faster: the window comes up first and your games load behind it, and what was read of each game is kept, so later launches only read the games that changed (or all of them once, after an update that changes how games are read).\n- Archive: click a column's name to sort by it, and click it again to turn the order around.\n- Settings: Champion select (auto-accept, auto-ban, auto-pick) is in the League of Legends tab. While League is the only game you record there are no tabs, and it stays after Scores.\n- Filters: type ! first to pick from the filters the other way round (not player:, not mode:).\n\n---\n\n- A filter typed with ! whose value you pick from the list becomes a \"not\" block; it was losing the !.",
+  "published": "2026-12-26T18:26:20Z",
+  "signature": "865b4f3313a681e405be3035b9ec11b431d7a84fb25c3f5c86fe8fddc941ea3b10cc69ea0a3ec7e31a9ec9841ad82d3e8d806e7fddcb5b1ccee9eed778795e08"
 }
