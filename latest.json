@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.3.1",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.3.1/Astrolabe-1.3.1.zip",
-  "sha256": "960c8d61ffded0ee3f7b3c9b2ba281aed54c759d41fab42080a82edee1242921",
-  "size": 129100607,
-  "notes": "- The first-run setup asks which games you play: League of Legends, Deadlock or both. Picking Deadlock shows what to turn on in Steam once the setup is done.\n- Settings > League of Legends has Record League of Legends. Turn it off if you only want your other games recorded; your League stats are still added to Matches.\n- Each game you add in Settings > Other games gets its own section in the list at the left, with all its settings on one page: video, audio sources, clip keys and storage limit.\n\n---\n\n- Fixed: in ARAM: Mayhem, Viego's build order still had the items of the champions he possessed. Games you already have are right too.",
-  "published": "2026-12-27T17:29:37Z",
-  "signature": "29b21d4d63c2a18a0423507850ea1df2e2c8f100b25262a7e32948d079c79228f64e317a26f7bced476942668ac09473196938609f1d652597bf027851268b0d"
+  "version": "1.3.2",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.3.2/Astrolabe-1.3.2.zip",
+  "sha256": "cd55f70417bdddac50f33f272d9311cb3a93d1e31eedf905f6f7ebace8e6dfb3",
+  "size": 129100584,
+  "notes": "- Fixed: open folder, after Save clip as .mp4, opened the clips folder without selecting your clip. It's highlighted now, and so is a file you share.",
+  "published": "2026-12-27T18:13:36Z",
+  "signature": "802751d4a7102110cdd7dfc594517599e38a0a9268e11b16355759459eae699e9afa848795c371bc4de10e1134d759cc31730d60fea75589fa849a90fe7e1504"
 }
