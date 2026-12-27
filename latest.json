@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.3.2",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.3.2/Astrolabe-1.3.2.zip",
-  "sha256": "cd55f70417bdddac50f33f272d9311cb3a93d1e31eedf905f6f7ebace8e6dfb3",
-  "size": 129100584,
-  "notes": "- Fixed: open folder, after Save clip as .mp4, opened the clips folder without selecting your clip. It's highlighted now, and so is a file you share.",
-  "published": "2026-12-27T18:13:36Z",
-  "signature": "802751d4a7102110cdd7dfc594517599e38a0a9268e11b16355759459eae699e9afa848795c371bc4de10e1134d759cc31730d60fea75589fa849a90fe7e1504"
+  "version": "1.3.3",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.3.3/Astrolabe-1.3.3.zip",
+  "sha256": "e619aa5641f9ed35bfbaf7143830237bc5269dd91507e7be47bb2bf7a99be48f",
+  "size": 129119999,
+  "notes": "- Fixed: the sound came 0.2 to 0.4 seconds early in games where the League or Deadlock window closed before Astrolabe stopped recording, which is why only some games had it. Clips made with the clip key in games you don't record had it too.\n- Your older recordings are fixed in the background after this update, archived ones too. It takes a moment each, as the videos aren't written again.",
+  "published": "2026-12-27T20:10:00Z",
+  "signature": "bc9657d0915d161967f7ef6dcee2f52985e63050147d5f169cec1a044ecf03acfae995525610576f49a59d13538148255510902f8b32aad230a8cba13836500b"
 }
