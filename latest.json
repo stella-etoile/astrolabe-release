@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.2.2",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.2.2/Astrolabe-1.2.2.zip",
-  "sha256": "6be626dcd6c68ee87130f7e984a6e26beebb622ece0191bf20349bb5e500823a",
-  "size": 85557714,
-  "notes": "- Astrolabe opens much faster: the window comes up first and your games load behind it, and what was read of each game is kept, so later launches only read the games that changed (or all of them once, after an update that changes how games are read).\n- Archive: click a column's name to sort by it, and click it again to turn the order around.\n- Settings: Champion select (auto-accept, auto-ban, auto-pick) is in the League of Legends tab. While League is the only game you record there are no tabs, and it stays after Scores.\n- Filters: type ! first to pick from the filters the other way round (not player:, not mode:).\n\n---\n\n- A filter typed with ! whose value you pick from the list becomes a \"not\" block; it was losing the !.",
-  "published": "2026-12-26T18:26:20Z",
-  "signature": "865b4f3313a681e405be3035b9ec11b431d7a84fb25c3f5c86fe8fddc941ea3b10cc69ea0a3ec7e31a9ec9841ad82d3e8d806e7fddcb5b1ccee9eed778795e08"
+  "version": "1.2.4",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.2.4/Astrolabe-1.2.4.zip",
+  "sha256": "1b67bc4acc06aa875624516f04a32e6d89571667a226335b8e792e96a17c1f48",
+  "size": 85694926,
+  "notes": "- The first time Astrolabe opens on a PC, a setup screen asks where recordings go, how much space they may use and which sounds to record, and checks that sound and FFmpeg work. Settings > Set up again opens it any time.\n- Installing happens inside Astrolabe now: unzip it, open Astrolabe.exe and press Start recording. It asks to install FFmpeg if it's missing, checks that recording works, puts Astrolabe in its own folder with Start menu and desktop shortcuts, and opens it from there. Install Astrolabe.cmd is gone.\n- Full disks: a game isn't recorded with less than 3 GB free (League stats are still kept), and a recording that's about to fill the drive stops early so what it has can be saved. You get a notification, and Matches shows a bar when space is running low.\n- Privacy, at the bottom of Settings (click it to open it), lists everything Astrolabe goes online for and what it sends. Below it, Legal has Riot's notice.",
+  "published": "2026-12-27T03:23:37Z",
+  "signature": "6843fdf5bc6dec8143820de30da0f1ad9f8a9efaf9e3f67ccb791cef997dde68b920c7e001ffb4bd0180fdee8e867b4253419e0d3521dba70737eb72e9a8ca05"
 }
