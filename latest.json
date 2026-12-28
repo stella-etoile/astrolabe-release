@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.3.7",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.3.7/Astrolabe-1.3.7.zip",
-  "sha256": "8928c77301b4e28b04f71425b6d5eb1b06604e9c9698b06ccfcbb080c46e8fdd",
-  "size": 129213681,
-  "notes": "- Fixed: the window couldn't be moved, minimized or closed during the first setup, and could open with its bottom under the taskbar, where the setup's buttons are.\n- Fixed: the window froze for a few seconds the first time Astrolabe opened after an update.\n- Fixed: Settings took most of a second to open the first time, and What's new opened slowly.",
-  "published": "2026-12-28T15:44:55Z",
-  "signature": "1ffd5e03e8c7b3f5b9add43c9faf494c493006ad2f79223f92dab3c5e250818179b72bdca8bb12f20a4fa1756c8b4baf20410d7f95d0c1ae2fdece0e6255710a"
+  "version": "1.3.8",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.3.8/Astrolabe-1.3.8.zip",
+  "sha256": "af2eea72a0e3d957b23678c1dc1e08a986bd62cbf69055cc3131c72795a93892",
+  "size": 129221259,
+  "notes": "- Fixed: Archive's folder settings were cut off unless the window was maximized, mostly with large text.\n- Fixed: closing or updating Astrolabe while it was scoring games could send a crash report, though nothing was lost.",
+  "published": "2026-12-28T16:38:23Z",
+  "signature": "ff27d0271dfa8b72510f37a4afa87ec6972bfd8a84d489c77ec4e94d68d35c89ba10122afa5c9acccad1f0a1ac3e037cf3faf5571dfc2d26de8f8085309a1c0e"
 }
