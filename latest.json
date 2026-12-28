@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.3.4",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.3.4/Astrolabe-1.3.4.zip",
-  "sha256": "ceaffc36fe0e1aecc7db2ea76c41098b1b0f16e3f27f9a87300e17ab51446336",
-  "size": 129117773,
-  "notes": "- Changed the wording in scores to make it less ambiguous.\n\n---\n\n- Fixed: Deaths counted Karthus, Sion and Kog'Maw as dead for only a few seconds, because of their passives.",
-  "published": "2026-12-28T11:47:31Z",
-  "signature": "0f859828a21b9a887c918c33de2d5ba0a64935820e6e6d2e1d44e9edb871c0cd31e1b47ec36cc567dda2fdaf9349e751cb3556adfd9d5f9e8c241309ae3eff05"
+  "version": "1.3.5",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.3.5/Astrolabe-1.3.5.zip",
+  "sha256": "905804dff54dbb1240fd4dcc5cfd0fd01ff03c04cebd8488382ce0314a581cf3",
+  "size": 129143156,
+  "notes": "- Updates install by themselves even when the window is open, as long as no game is being recorded, you aren't in a League lobby or queue, and you aren't using Astrolabe. The window opens again on the page you had open.\n- An update that waited for a game to end checks again first, and installs the newest version if another came out meanwhile.\n- Updates don't wait for moving, shrinking or trimming to finish anymore: it stops, and carries on after the update.",
+  "published": "2026-12-28T12:06:10Z",
+  "signature": "e912104194096023d68ea5e76ebfff9d9d3a4b537008ec6e90bc000ea169d58abfb853bf03001a15c747ae22e534bb2cb04208e4a4834a2bd8e4cc42d008de0e"
 }
