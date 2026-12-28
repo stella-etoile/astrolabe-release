@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.3.5",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.3.5/Astrolabe-1.3.5.zip",
-  "sha256": "905804dff54dbb1240fd4dcc5cfd0fd01ff03c04cebd8488382ce0314a581cf3",
-  "size": 129143156,
-  "notes": "- Updates install by themselves even when the window is open, as long as no game is being recorded, you aren't in a League lobby or queue, and you aren't using Astrolabe. The window opens again on the page you had open.\n- An update that waited for a game to end checks again first, and installs the newest version if another came out meanwhile.\n- Updates don't wait for moving, shrinking or trimming to finish anymore: it stops, and carries on after the update.",
-  "published": "2026-12-28T12:06:10Z",
-  "signature": "e912104194096023d68ea5e76ebfff9d9d3a4b537008ec6e90bc000ea169d58abfb853bf03001a15c747ae22e534bb2cb04208e4a4834a2bd8e4cc42d008de0e"
+  "version": "1.3.6",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.3.6/Astrolabe-1.3.6.zip",
+  "sha256": "3e012d8ba9fa210d44e212da30fe58a5607b3035b6bd9167cf6fe3410125bf2e",
+  "size": 129201571,
+  "notes": "- Your games show right away after an update, instead of all being read again first. They and their scores are brought up to date in the background, with a bar at the top showing how far it is.\n- ARAM scores: dying alone costs less if you had a big share of your team's kills or damage, like your other deaths already did.\n\n---\n\n- Fixed: a game could go missing from Matches, and the recorder stop with an error, when two parts of Astrolabe saved the game's details in the same moment. Games this happened to are repaired and come back.\n- Fixed: the window froze for seconds at a time while scores were worked out again after an update.\n- Fixed: Analysis, Files, Archive and Settings could take seconds to open in the first minute after launch.",
+  "published": "2026-12-28T14:38:57Z",
+  "signature": "3367479621c23ac44be3754998db653d7c6486c986fd8863b1a4e57ea3ff604625cac8afd6e93151efacdf3c1943e508e66f815a90b78211f1c08a976f160f07"
 }
