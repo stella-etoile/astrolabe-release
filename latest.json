@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.3.6",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.3.6/Astrolabe-1.3.6.zip",
-  "sha256": "3e012d8ba9fa210d44e212da30fe58a5607b3035b6bd9167cf6fe3410125bf2e",
-  "size": 129201571,
-  "notes": "- Your games show right away after an update, instead of all being read again first. They and their scores are brought up to date in the background, with a bar at the top showing how far it is.\n- ARAM scores: dying alone costs less if you had a big share of your team's kills or damage, like your other deaths already did.\n\n---\n\n- Fixed: a game could go missing from Matches, and the recorder stop with an error, when two parts of Astrolabe saved the game's details in the same moment. Games this happened to are repaired and come back.\n- Fixed: the window froze for seconds at a time while scores were worked out again after an update.\n- Fixed: Analysis, Files, Archive and Settings could take seconds to open in the first minute after launch.",
-  "published": "2026-12-28T14:38:57Z",
-  "signature": "3367479621c23ac44be3754998db653d7c6486c986fd8863b1a4e57ea3ff604625cac8afd6e93151efacdf3c1943e508e66f815a90b78211f1c08a976f160f07"
+  "version": "1.3.7",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.3.7/Astrolabe-1.3.7.zip",
+  "sha256": "8928c77301b4e28b04f71425b6d5eb1b06604e9c9698b06ccfcbb080c46e8fdd",
+  "size": 129213681,
+  "notes": "- Fixed: the window couldn't be moved, minimized or closed during the first setup, and could open with its bottom under the taskbar, where the setup's buttons are.\n- Fixed: the window froze for a few seconds the first time Astrolabe opened after an update.\n- Fixed: Settings took most of a second to open the first time, and What's new opened slowly.",
+  "published": "2026-12-28T15:44:55Z",
+  "signature": "1ffd5e03e8c7b3f5b9add43c9faf494c493006ad2f79223f92dab3c5e250818179b72bdca8bb12f20a4fa1756c8b4baf20410d7f95d0c1ae2fdece0e6255710a"
 }
