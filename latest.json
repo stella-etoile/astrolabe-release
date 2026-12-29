@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.3.11",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.3.11/Astrolabe-1.3.11.zip",
-  "sha256": "8f4c71a1f8d00afc23e0f3db9e0594ba13d84a104c1392d7584a90d1cb70da73",
-  "size": 129252038,
-  "notes": "- Spotify is now one of the audio tracks that are always there, off until you turn it on. If you had added it yourself, yours is kept as it was.\n- Add audio source asks what to add: an app, a microphone or system sound. Added tracks now look like the others, and an app isn't recorded until you've typed which one.\n- Every audio track shows its sync offset, and its test and type are in the ⋮ menu instead of a second line.\n- Fixed: a microphone you added could swap places with Mic if it was above it in the list, and tracks added without a name shared one volume.",
-  "published": "2026-12-29T13:27:22Z",
-  "signature": "2175c0f88850a1757386bb3556b5684ea3a217f3196f48e0b2ea0d79f6f75f724a9c6ee8822298cc100efc19466eec7f6239db9b4006863702b19809d5fd5604"
+  "version": "1.3.13",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.3.13/Astrolabe-1.3.13.zip",
+  "sha256": "b11e417442fd5e1af00fd8d2e94692947a170c7354f8e4e3b5695f2b045bb2c7",
+  "size": 129279375,
+  "notes": "- A game is ready to watch much sooner after it ends: its sound is no longer compressed a second time while the video and sound are put together.",
+  "published": "2026-12-29T22:58:19Z",
+  "signature": "82a74d103768c2c3e955f9c45580b6b0a8ace0667f508fb6ade6ff3e48c7bf7a47bb02b53f0424ef08cd202adeb016755aa40762bccf4f82fa2612f96af61f0a"
 }
