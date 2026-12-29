@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.3.10",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.3.10/Astrolabe-1.3.10.zip",
-  "sha256": "f7086a7987bec8b4a4f56c7929962ef17b51ee0931afc4428a46c3538c69219c",
-  "size": 129247430,
-  "notes": "- You can support Astrolabe on Ko-fi, with the button at the bottom of Settings' list or the link in What's new.",
-  "published": "2026-12-29T12:48:51Z",
-  "signature": "2c7c2b8e21c9e41f2221aca3bc0a71e97b83960418727343e002c3ebecf16f6bcbc21ebe138d15daa51ed13ccaf7ee378f6b9c8aa45fc3f8bae74bd225adaa00"
+  "version": "1.3.11",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.3.11/Astrolabe-1.3.11.zip",
+  "sha256": "8f4c71a1f8d00afc23e0f3db9e0594ba13d84a104c1392d7584a90d1cb70da73",
+  "size": 129252038,
+  "notes": "- Spotify is now one of the audio tracks that are always there, off until you turn it on. If you had added it yourself, yours is kept as it was.\n- Add audio source asks what to add: an app, a microphone or system sound. Added tracks now look like the others, and an app isn't recorded until you've typed which one.\n- Every audio track shows its sync offset, and its test and type are in the ⋮ menu instead of a second line.\n- Fixed: a microphone you added could swap places with Mic if it was above it in the list, and tracks added without a name shared one volume.",
+  "published": "2026-12-29T13:27:22Z",
+  "signature": "2175c0f88850a1757386bb3556b5684ea3a217f3196f48e0b2ea0d79f6f75f724a9c6ee8822298cc100efc19466eec7f6239db9b4006863702b19809d5fd5604"
 }
