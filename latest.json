@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.3.9",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.3.9/Astrolabe-1.3.9.zip",
-  "sha256": "55cebd3ab27026f156c131e6407472a379dc7a0615c9c001a5a03e15b4917887",
-  "size": 129221235,
-  "notes": "- Archive has more room when the window isn't maximized: its title only shows when it is.",
-  "published": "2026-12-29T00:21:31Z",
-  "signature": "d616219cae8c67bfac8e1ac47c522be61c08211dd475a7a3ed0b0b4312a2936b331cd617016d808da4a738332f8648de7430e76d2354288908cb8bed7a00a503"
+  "version": "1.3.10",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.3.10/Astrolabe-1.3.10.zip",
+  "sha256": "f7086a7987bec8b4a4f56c7929962ef17b51ee0931afc4428a46c3538c69219c",
+  "size": 129247430,
+  "notes": "- You can support Astrolabe on Ko-fi, with the button at the bottom of Settings' list or the link in What's new.",
+  "published": "2026-12-29T12:48:51Z",
+  "signature": "2c7c2b8e21c9e41f2221aca3bc0a71e97b83960418727343e002c3ebecf16f6bcbc21ebe138d15daa51ed13ccaf7ee378f6b9c8aa45fc3f8bae74bd225adaa00"
 }
