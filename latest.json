@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.3.8",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.3.8/Astrolabe-1.3.8.zip",
-  "sha256": "af2eea72a0e3d957b23678c1dc1e08a986bd62cbf69055cc3131c72795a93892",
-  "size": 129221259,
-  "notes": "- Fixed: Archive's folder settings were cut off unless the window was maximized, mostly with large text.\n- Fixed: closing or updating Astrolabe while it was scoring games could send a crash report, though nothing was lost.",
-  "published": "2026-12-28T16:38:23Z",
-  "signature": "ff27d0271dfa8b72510f37a4afa87ec6972bfd8a84d489c77ec4e94d68d35c89ba10122afa5c9acccad1f0a1ac3e037cf3faf5571dfc2d26de8f8085309a1c0e"
+  "version": "1.3.9",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.3.9/Astrolabe-1.3.9.zip",
+  "sha256": "55cebd3ab27026f156c131e6407472a379dc7a0615c9c001a5a03e15b4917887",
+  "size": 129221235,
+  "notes": "- Archive has more room when the window isn't maximized: its title only shows when it is.",
+  "published": "2026-12-29T00:21:31Z",
+  "signature": "d616219cae8c67bfac8e1ac47c522be61c08211dd475a7a3ed0b0b4312a2936b331cd617016d808da4a738332f8648de7430e76d2354288908cb8bed7a00a503"
 }
