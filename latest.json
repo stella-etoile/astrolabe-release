@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.3.13",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.3.13/Astrolabe-1.3.13.zip",
-  "sha256": "b11e417442fd5e1af00fd8d2e94692947a170c7354f8e4e3b5695f2b045bb2c7",
-  "size": 129279375,
-  "notes": "- A game is ready to watch much sooner after it ends: its sound is no longer compressed a second time while the video and sound are put together.",
-  "published": "2026-12-29T22:58:19Z",
-  "signature": "82a74d103768c2c3e955f9c45580b6b0a8ace0667f508fb6ade6ff3e48c7bf7a47bb02b53f0424ef08cd202adeb016755aa40762bccf4f82fa2612f96af61f0a"
+  "version": "1.4.0",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.4.0/Astrolabe-1.4.0.zip",
+  "sha256": "94494250f4193b69e2dd6f49b5a7928cb5a3dcf4f020beddd3afa5787c3fa1d2",
+  "size": 129428591,
+  "notes": "- Your Discord profile also shows when you're in League's champion select, with its mode, if Show what I'm recording on Discord is on.\n\n---\n\n- Experimental: a Champ select tab (Settings > League of Legends > Champion select, off to start). It's there while you're in a Summoner's Rift champion select and guesses which role each enemy champion plays, updated as they pick. If one is wrong, drag it to the right role.\n- Experimental Champ select tab: it shows your past games and notes against your likely lane opponent, or any enemy you click. Click a game for its scoreboard, and Open game to watch it.\n- Experimental Champ select tab: it shows which of your champions do well and badly against your lane opponent, and your best and worst in your role, with your win rate on them, only from your own games. Champions that are banned, taken or that you don't own are left out.\n- Experimental Champ select tab: three layouts to pick from in its settings: Opponent first, Draft board, and a Slim window that sits beside League.\n- Experimental Champ select tab: it opens by itself when champion select starts and goes back to where you were when it ends (you can turn that off).\n- Experimental Champ select tab: the role guess goes by how champions are played this patch, on your server and at your rank. Its settings let you pick others, or use your own games instead (best with a few hundred games).\n\n---\n\n- Fixed: the League client box in Settings > League of Legends > Champion select showed stray lines like \"closed\".",
+  "published": "2026-12-30T01:59:10Z",
+  "signature": "6312af766bb3941cf7cc9a85eaf3a230b28be97c3556ba63b6e51357e3fc37a341e17ab778744d1fd3a5b37532410b73e8a8a18692ddc15da3bce4381a175808"
 }
