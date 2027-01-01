@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.6.3",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.6.3/Astrolabe-1.6.3.zip",
-  "sha256": "b08a78e5b61e079c4958524585fcf186b19cfc8efab186d803e5a5e4d04c0fd0",
-  "size": 129964616,
-  "notes": "- Experimental Champ select tab: when an enemy's role is a close guess, it shows both roles and how sure it is.\n- Experimental Champ select tab: once the game loads, the enemies' roles are corrected to the real ones.",
-  "published": "2027-01-01T05:11:44Z",
-  "signature": "d6cc2b52421d9f23a6ec77df1cc4257ba178e5e38196c3b61e780253e45513443a2acaf095db6b7c5e316271adb3ba616ebb1b76b70098d5621cfb46c327f40d"
+  "version": "1.6.4",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.6.4/Astrolabe-1.6.4.zip",
+  "sha256": "091ce00ff993efdec56e8491f91a47805053728e40a72735223449de8c186951",
+  "size": 129913527,
+  "notes": "- Experimental Champ select tab: recommended items is gone. Use runes and your past builds stay.\n\n---\n\n- Fixed: in the slim Champ select window, Use runes covered the last runes.",
+  "published": "2027-01-01T13:46:38Z",
+  "signature": "2b1e2bea6adbac4fb22b4b7c86e0cf78c5ee4c4a2c3807105a09067676da459ee3518b60231cb675ca190bf97d1c37965f3373e3b90466d266317eb0ca4e0206"
 }
