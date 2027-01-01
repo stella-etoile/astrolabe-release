@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.6.4",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.6.4/Astrolabe-1.6.4.zip",
-  "sha256": "091ce00ff993efdec56e8491f91a47805053728e40a72735223449de8c186951",
-  "size": 129913527,
-  "notes": "- Experimental Champ select tab: recommended items is gone. Use runes and your past builds stay.\n\n---\n\n- Fixed: in the slim Champ select window, Use runes covered the last runes.",
-  "published": "2027-01-01T13:46:38Z",
-  "signature": "2b1e2bea6adbac4fb22b4b7c86e0cf78c5ee4c4a2c3807105a09067676da459ee3518b60231cb675ca190bf97d1c37965f3373e3b90466d266317eb0ca4e0206"
+  "version": "1.6.5",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.6.5/Astrolabe-1.6.5.zip",
+  "sha256": "70e5c03941f60419157fe3a839949dee4d7c36c2a6f05cb99ed55fa1854b33aa",
+  "size": 130279351,
+  "notes": "- New clip screen: Clip opens around where you are, with your moments under the video. Trim in Files opens it too.\n- Join several moments into one clip, or Split one to take a part out.\n- Vertical clips, with your minimap and abilities moved into the picture.\n- Each clip size says about how big the file will be. Fits Discord keeps it under the upload limit, and Copy lets you paste it right away.\n- Share > Scoreboard picture: both teams or just you, to copy or save. Player names are off until you turn them on.\n- Settings > League of Legends > In-game settings: change League's hotkeys, camera, video, sound, voice and interface without opening League. It's laid out like League's own options.\n- Turn on persisted settings, there or in the tray menu: League can't change or reset your settings until you turn it off.\n- League's settings are backed up before each change. Restore puts a backup back.\n- If you close Astrolabe during a League game and open it again, the recordings are joined into one after the game. Notes and clips stay in the right place.\n- Your Discord profile also shows Arena and other League modes you don't record, if Show what I'm recording on Discord is on.\n- The Archive tab is now turned on in Settings > Archive. It stays on if you have archive folders.\n\n---\n\n- Fixed: What's new could stop at the newest few.\n- Fixed: if Astrolabe was ended while it was saving a game, the recording could lose its list of sounds or stay unfinished.\n- Fixed: sharing a game said Discord's free limit is 10 MB. It's 20 MB now.",
+  "published": "2027-01-01T23:44:44Z",
+  "signature": "c9cbf6d3d0920a439b0f35ba5e9944a2581fc320a01ddfe8059d129764ffc5c2e3f50cbd50dba3ea4493fcd070721a6bff3aa42849baae87eda630796cef060e"
 }
