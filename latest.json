@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.6.2",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.6.2/Astrolabe-1.6.2.zip",
-  "sha256": "5008b02b8fb51fe297cfd3606c4ce0629c74230e25aef55ba34b48fe7b589b5b",
-  "size": 129960050,
-  "notes": "- Experimental Champ select tab: Use on a past game, or Use runes on your usual build, puts those runes into League. Only a page named Astrolabe is replaced, never yours.",
-  "published": "2027-01-01T00:43:41Z",
-  "signature": "19f15b99406afd0c615fee573c1702147c367727fa8fb6bafbcc87a3303ae736f66f0555b8ce0c2b0c8b00ebc48c20181a164886c34bc63cab826a355e20be0d"
+  "version": "1.6.3",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.6.3/Astrolabe-1.6.3.zip",
+  "sha256": "b08a78e5b61e079c4958524585fcf186b19cfc8efab186d803e5a5e4d04c0fd0",
+  "size": 129964616,
+  "notes": "- Experimental Champ select tab: when an enemy's role is a close guess, it shows both roles and how sure it is.\n- Experimental Champ select tab: once the game loads, the enemies' roles are corrected to the real ones.",
+  "published": "2027-01-01T05:11:44Z",
+  "signature": "d6cc2b52421d9f23a6ec77df1cc4257ba178e5e38196c3b61e780253e45513443a2acaf095db6b7c5e316271adb3ba616ebb1b76b70098d5621cfb46c327f40d"
 }
