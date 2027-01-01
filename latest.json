@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.6.1",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.6.1/Astrolabe-1.6.1.zip",
-  "sha256": "67b8723b33af71d85337dccdde11261283e879192f505f8fe7203ac68c7ce200",
-  "size": 129942005,
-  "notes": "- Experimental Champ select tab: recommended items has Crit and Attack speed. Randuin's Omen and Frozen Heart show against teams with two or more champions who build that, if your champion can build them.\n- Experimental Champ select tab: the components in your builds are smaller.",
-  "published": "2026-12-31T20:53:53Z",
-  "signature": "c876aab1bee9d9db44d7cb0ee80415375232f21ebdd6ec51f801aba8bab43caf2d492e806691028700608aac571442f1162d41fae06ce21cada3be3a4a86e20b"
+  "version": "1.6.2",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.6.2/Astrolabe-1.6.2.zip",
+  "sha256": "5008b02b8fb51fe297cfd3606c4ce0629c74230e25aef55ba34b48fe7b589b5b",
+  "size": 129960050,
+  "notes": "- Experimental Champ select tab: Use on a past game, or Use runes on your usual build, puts those runes into League. Only a page named Astrolabe is replaced, never yours.",
+  "published": "2027-01-01T00:43:41Z",
+  "signature": "19f15b99406afd0c615fee573c1702147c367727fa8fb6bafbcc87a3303ae736f66f0555b8ce0c2b0c8b00ebc48c20181a164886c34bc63cab826a355e20be0d"
 }
