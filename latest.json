@@ -1,10 +1,10 @@
 {
   "app": "astrolabe",
-  "version": "1.6.5",
-  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.6.5/Astrolabe-1.6.5.zip",
-  "sha256": "70e5c03941f60419157fe3a839949dee4d7c36c2a6f05cb99ed55fa1854b33aa",
-  "size": 130279351,
-  "notes": "- New clip screen: Clip opens around where you are, with your moments under the video. Trim in Files opens it too.\n- Join several moments into one clip, or Split one to take a part out.\n- Vertical clips, with your minimap and abilities moved into the picture.\n- Each clip size says about how big the file will be. Fits Discord keeps it under the upload limit, and Copy lets you paste it right away.\n- Share > Scoreboard picture: both teams or just you, to copy or save. Player names are off until you turn them on.\n- Settings > League of Legends > In-game settings: change League's hotkeys, camera, video, sound, voice and interface without opening League. It's laid out like League's own options.\n- Turn on persisted settings, there or in the tray menu: League can't change or reset your settings until you turn it off.\n- League's settings are backed up before each change. Restore puts a backup back.\n- If you close Astrolabe during a League game and open it again, the recordings are joined into one after the game. Notes and clips stay in the right place.\n- Your Discord profile also shows Arena and other League modes you don't record, if Show what I'm recording on Discord is on.\n- The Archive tab is now turned on in Settings > Archive. It stays on if you have archive folders.\n\n---\n\n- Fixed: What's new could stop at the newest few.\n- Fixed: if Astrolabe was ended while it was saving a game, the recording could lose its list of sounds or stay unfinished.\n- Fixed: sharing a game said Discord's free limit is 10 MB. It's 20 MB now.",
-  "published": "2027-01-01T23:44:44Z",
-  "signature": "c9cbf6d3d0920a439b0f35ba5e9944a2581fc320a01ddfe8059d129764ffc5c2e3f50cbd50dba3ea4493fcd070721a6bff3aa42849baae87eda630796cef060e"
+  "version": "1.6.6",
+  "url": "https://github.com/stella-etoile/astrolabe-release/releases/download/v1.6.6/Astrolabe-1.6.6.zip",
+  "sha256": "75a2131783c4c84ce7535c905e10684e42975eeb2bfba3c6c8b975c117f5cd96",
+  "size": 130324176,
+  "notes": "- NEW: After an update, you can rate what changed in the version you had from 1 to 5, and add a message if you like.\n- NEW: Settings > League of Legends > In-game settings. You can change League's FPS limit, under Video.\n- ADJUSTED: What's new groups the changes under new, adjusted, removed, experimental and fixed.\n- ADJUSTED: The window's smallest width now fits League's hotkeys side by side in Settings.\n\n---\n\n- FIXED: The boxes under League's hotkeys could be cut off at the right.",
+  "published": "2027-01-02T02:05:29Z",
+  "signature": "91f808f32dad99c83a51658b67d6d204329861ec46145646116513125aa3477c6242e1ccb3dcac93a954e0fd3ec318e62157aa18066da6a388842db59cabdb0e"
 }
